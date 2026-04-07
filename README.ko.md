@@ -3,6 +3,10 @@
 > **AI 프로젝트의 안전성과 거버넌스를 클릭 한 번으로 점수화.**
 > 31가지 모범 사례 규칙을 검사하고 A ~ F 등급을 반환합니다.
 
+<div align="right">
+  <a href="./README.md">🇺🇸 English</a> &nbsp;|&nbsp; <a href="./README.ko.md">🇰🇷 한국어</a>
+</div>
+
 [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Actions-AI%20Harness%20Scorecard-blue?logo=github)](https://github.com/marketplace/actions/ai-harness-scorecard)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-yellow?logo=python)](https://www.python.org/downloads/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows)](https://www.microsoft.com/windows)
